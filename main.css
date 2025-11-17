@@ -1,0 +1,320 @@
+ body{
+    margin: 0;
+    padding: 0;
+}
+.box{
+    display: flex;
+    gap: 25px;
+    justify-content: space-around;
+    border-bottom: 1px solid black;
+    padding: 37px 58px;
+}
+.box a{
+    display: flex;
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 18px;
+}
+.box1{
+    background-image: linear-gradient(
+        to right,
+        rgba(0, 0, 0, 0.7),
+        rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0.7)
+    ), url('./assets/picture.jpg');
+    background-size: cover;   
+    background-repeat: no-repeat;
+    padding: 140px 370px; 
+    color: white;
+}
+.box1 h2{
+    width: 500px;
+    font-size: 60px;
+}
+.box1 p{
+    font-size: 30px;
+}
+.box1 button{
+    font-size: 17px;
+    padding: 15px 25px;
+    margin-bottom: 100px;
+}
+.box2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+}
+.box2 h2{
+    font-size: 29px;
+}
+
+.more-info{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.box3{
+    text-align: center;
+}
+.box3 a{
+    text-decoration: none;
+    color: black;
+    font-size: 23px;
+}
+.box3 button{
+    border: none;
+    color: rgb(160, 20, 160);
+    cursor: pointer;
+    font-size: 17px;
+}
+.box4{
+    text-align: center;
+}
+.box4 a{
+    text-decoration: none;
+    color: black; 
+    font-size: 23px;
+}
+.box4 button{
+    border: none;
+    color: rgb(160, 20, 160);
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.parent{
+    margin: 100px 360px;
+    width: 780px;
+    height: 500px;
+    background-image: url(./assets/rocket.jpg);
+    background-size: cover;
+    position: relative;
+}
+.child{
+    background-image: url(
+        ./assets/bg\ color.png 
+    ); 
+    width: 480px;
+    height: 280px;
+    position: absolute;
+    bottom: -70px;
+    color: white;
+    right: -340px;
+}
+.child h3{
+    display: flex;
+    padding: 8px 35px ;
+    font-size: 35px;
+}
+.child h5{
+    font-size: 20px;
+    padding: 0px 35px;
+}
+.child a{
+    padding: 0px 35px;
+}
+.child button{
+    font-size: 18px;
+    padding: 15px 38px;
+}
+
+.parent1{
+    margin: 150px 360px 150px 750px;
+    width: 800px;
+    height: 500px;
+    background-image: url(./assets/picture2.jpg);
+    background-size: cover;
+    position: relative;
+}
+.child1{
+    background-image: url(
+        ./assets/bg\ color.png
+    );
+    width: 480px;
+    height: 280px;
+    color: white;
+    position: absolute;
+    bottom: -70px;
+    left: -340px;
+}
+.child1 h3{
+    padding: 0px 35px ;
+    font-size: 35px;
+}
+.child1 h5{
+    font-size: 19px;
+    padding: 0px 35px;
+}
+.child1 a{
+    padding: 0px 35px;
+}
+.child1 button{
+    font-size: 18px;
+    padding: 15px 38px;
+}
+
+.parent2{
+    margin: 80px 300px;
+    width: 800px;
+    height: 500px;
+    background-image: url(./assets/picture.jpg);
+    background-size: cover;
+    position: relative;
+}
+.child2{
+    background-image: url(
+        ./assets/bg\ color.png
+    );
+    width: 480px;
+    height: 330px;
+    color: white;
+    position: absolute;
+    bottom: -70px;
+    right: -340px;
+}
+.child2 h3{
+    padding: 0px 35px ;
+    font-size: 38px;
+}
+.child2 h5{
+    font-size: 20px;
+    padding: 0px 35px;
+}
+.child2 a{
+    padding: 0px 35px;
+}
+.child2 button{
+    font-size: 18px;
+    padding: 13px 40px;
+}
+
+.gap1{
+    margin: 0px;
+    padding: 0px;
+    text-align: center;
+    padding: 60px;
+}
+.gap p{
+    font-size: 33px;
+}
+.gap1 button{
+    background-color: blueviolet;
+    color: white;
+    padding: 14px 45px;
+    font-size: 17px;
+    border: none;
+}
+
+.qoragap{
+    margin: 0px 0px 80px;
+    padding: 0px;
+    text-align: center;
+    display: flex;
+    padding: 60px;
+    justify-content: center;
+}
+.qgap{
+    width: 730px;
+    height: 200px;
+}
+.qoragap p{
+    font-size: 35px;
+}
+
+.purple{
+    margin: 0px;
+    padding: 40px;
+    display: flex; 
+    justify-content: center;
+    background-color: #a25fd4;
+    color: white;
+}
+.boxpurp h2{
+    font-size: 42px;
+}
+.boxpurp h4{
+    width: 720px;
+    font-size: 22px;
+}
+.btnpurp{
+    margin: 90px 90px;
+    display: flex;
+    justify-content: center;
+}
+.btnpurp button{
+    width: 175px;
+    height: 54px;
+    padding: 10px 20px; 
+    font-size:  18px;
+}
+
+.information{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+    background-color: black;
+    padding: 30px 20px;
+}
+.box5{
+    color: white;
+    padding: 25px;
+}
+.box5 small{
+    color: gray;
+}
+.box5 ul{
+    list-style: none;
+}
+.box5 a{
+    text-decoration: none;
+    font-size: 25px;
+    color: white;
+    line-height: 40px;
+}
+
+.box6{
+    padding: 20px;
+}
+.box6 ul{
+    list-style: none;
+    line-height: 30px;
+}
+.box6 small{
+    color: gray;
+}
+.box6 a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+.box6 li{
+    color: white;
+}
+
+.box7{
+    padding: 20px;
+}
+.box7 small{
+    color: gray;
+}
+.box7 li{
+    list-style: none;
+    color: white;
+    line-height: 25px;
+}
+.img{
+    margin: 0px;
+    padding: 36px;
+}
+.img1 i{
+    font-size: 19px;
+}
+.box8{
+    margin: 0px;
+    padding: 0px;
+}
+.box8 small{
+    color: gray;
+}
